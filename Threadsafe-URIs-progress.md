@@ -77,51 +77,51 @@
 # Interfaces implemented by nsIURI objects
 
 ### nsStandardURL
-nsIFileURL -> nsIURL -> nsIURI -> nsISupports
-nsIStandardURL -> nsIMutable -> nsISupports
-nsISerializable -> nsISupports
-nsIClassInfo -> nsISupports
-nsISizeOf -> nsISupports
-nsIIPCSerializableURI -> nsISupports
-nsISensitiveInfoHiddenURI -> nsISupports
+* `nsIFileURL -> nsIURL -> nsIURI -> nsISupports`
+* `nsIStandardURL -> nsIMutable -> nsISupports`
+* `nsISerializable -> nsISupports`
+* `nsIClassInfo -> nsISupports`
+* `nsISizeOf -> nsISupports`
+* `nsIIPCSerializableURI -> nsISupports`
+* `nsISensitiveInfoHiddenURI -> nsISupports`
 
 ### nsSimpleURI
-nsIURI -> nsISupports
-nsISerializable -> nsISupports
-nsIClassInfo -> nsISupports
-nsIMutable -> nsISupports
-nsISizeOf -> nsISupports
-nsIIPCSerializableURI -> nsISupports
+* `nsIURI -> nsISupports`
+* `nsISerializable -> nsISupports`
+* `nsIClassInfo -> nsISupports`
+* `nsIMutable -> nsISupports`
+* `nsISizeOf -> nsISupports`
+* `nsIIPCSerializableURI -> nsISupports`
 
 ### nsSimpleNestedURI: (extends nsSimpleURI)
-nsINestedURI -> nsISupports
+* `nsINestedURI -> nsISupports`
 
 ### nsNestedAboutURI: (extends nsSimpleNestedURI)
 
 ### SubstitutingURL: (extends nsStandardURL)
 
 ### nsJARURI
-nsIJARURI -> nsIURL -> nsIURI -> nsISupports
-nsISerializale -> nsISupports
-nsIClassInfo -> nsISupports
-nsINestedURI -> nsISupports
-nsIIPCSerializableURI -> nsISupports
+* `nsIJARURI -> nsIURL -> nsIURI -> nsISupports`
+* `nsISerializale -> nsISupports`
+* `nsIClassInfo -> nsISupports`
+* `nsINestedURI -> nsISupports`
+* `nsIIPCSerializableURI -> nsISupports`
 
 ### NullPrincipalURI
-nsIURI -> nsISupports
-nsISizeOf -> nsISupports
-nsIIPCSerializableURI -> nsISupports
+* `nsIURI -> nsISupports`
+* `nsISizeOf -> nsISupports`
+* `nsIIPCSerializableURI -> nsISupports`
 
 ### nsMozIconURI
-nsIMozIconURI -> nsIURI -> nsISupports
-nsIIPCSerializableURI -> nsISupports
-nsINestedURI -> nsISupports
+* `nsIMozIconURI -> nsIURI -> nsISupports`
+* `nsIIPCSerializableURI -> nsISupports`
+* `nsINestedURI -> nsISupports`
 
 ### nsHostObjectURI: (extends nsSimpleURI)
-nsIURIWithPrincipal -> nsISupports
-nsIURIWithBlobImpl -> nsISupports
-nsSupportsWeakReference -> nsISupportsWeakReference -> nsISupports (!!)
-void ForgetBlobImpl() (!!)
+* `nsIURIWithPrincipal -> nsISupports`
+* `nsIURIWithBlobImpl -> nsISupports`
+* `nsSupportsWeakReference -> nsISupportsWeakReference -> nsISupports (!!)`
+* `void ForgetBlobImpl() (!!)`
 
 # Protocol handler implementations:
 
