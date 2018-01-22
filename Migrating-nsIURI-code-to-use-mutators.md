@@ -1,4 +1,4 @@
-## Simple JS example
+## JS: Instantiate new SimpleURI and set spec and ref
 ```javascript
 
 function newURI(aSpec) {
@@ -16,7 +16,7 @@ becomes
 
 
 function newURI(aSpec) {
-  return Cc["@mozilla.org/network/simple-uri-mutator;1"]
+  return Cc["@mozilla.org/network/simple-uri-mutator;1"] // note _mutator_ in the name
            .createInstance(Ci.nsIURIMutator)
            .setSpec(aSpec)
            .setRef("bla")
@@ -25,7 +25,32 @@ function newURI(aSpec) {
 
 ```
 
-## Simple C++ example
+## JS: change the ref on a URI
+```javascript
+
+function changeRef(aURI) {
+  let uri = aURI.clone();
+  uri.ref = "bla";
+  return uri;
+}
+
+```
+
+becomes 
+
+```javascript
+
+
+function changeRef(aURI) {
+  return aURI.mutate()
+             .setRef("bla")
+             .finalize()
+}
+
+```
+
+
+## C++: return new URI with different ref
 
 ```C++
 nsresult OldWay(nsIURI* aURI, nsIURI** changedURI) {
@@ -45,5 +70,54 @@ nsresult EvenBetterWay(nsIURI* aURI, nsIURI** changedURI) {
     return NS_MutateURI(aURI)
              .SetRef(NS_LITERAL_CSTRING("test"));
              .Finalize(changedURI);
+}
+```
+
+## C++: instantiate new URI via explicit mutator class
+
+```C++
+nsresult OldWay(nsACString& aSpec, nsIURI** aNewURI) {
+    nsCOMPtr<nsIURI> newURI = new nsStandardURL();
+    nsresult rv = newURI->SetSpec(aSpec);
+    NS_ENSURE_SUCCESS(rv, rv);
+    newURI.forget(aNewURI);
+    return NS_OK;
+}
+```
+
+becomes
+```C++
+#include "nsIURIMutator.h"
+nsresult EvenBetterWay(nsACString& aSpec, nsIURI** aNewURI) {
+    return NS_MutateURI(new nsStandardURL::Mutator())
+             .SetSpec(aSpec)
+             .Finalize(aNewURI);
+}
+```
+
+
+## C++: instantiate new URI via contract ID
+
+```C++
+nsresult OldWay(nsACString& aSpec, nsIURI** aNewURI) {
+    nsCOMPtr<nsIStandardURL> stdURL(do_CreateInstance(NS_STANDARDURL_CONTRACTID));
+    nsresult rv = stdURL->Init(nsIStandardURL::URLTYPE_NO_AUTHORITY, -1,
+                               aSpec, nullptr, nullptr);
+    NS_ENSURE_SUCCESS(rv, rv);
+    stdURL.forget(aNewURI);
+    return NS_OK;
+}
+```
+
+becomes
+```C++
+#include "nsIURIMutator.h"
+nsresult EvenBetterWay(nsACString& aSpec, nsIURI** aNewURI) {
+    return NS_MutateURI(NS_STANDARDURLMUTATOR_CONTRACTID) /* note mutator in the name */
+             .Apply<nsIStandardURLMutator>(&nsIStandardURLMutator::Init,
+                                           nsIStandardURL::URLTYPE_NO_AUTHORITY, -1,
+                                           aSpec, nullptr, nullptr,
+                                           nullptr) /* last arg is mutator. Usually null in C++ */
+             .Finalize(aNewURI);
 }
 ```
