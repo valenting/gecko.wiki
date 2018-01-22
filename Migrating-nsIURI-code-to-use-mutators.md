@@ -121,3 +121,29 @@ nsresult EvenBetterWay(nsACString& aSpec, nsIURI** aNewURI) {
              .Finalize(aNewURI);
 }
 ```
+
+## JS: call init (or other methods) on a URI
+```javascript
+
+function init(aSpec) {
+  let uri = Cc["@mozilla.org/network/standard-url;1"]
+              .createInstance(Ci.nsIStandardURL);
+  uri.init(Ci.nsIStandardURL.URLTYPE_AUTHORITY, 65535, aSpec, "UTF-8", null);
+  return uri; // returns nsIStandardURL
+}
+
+```
+
+becomes 
+
+```javascript
+
+function init(aSpec) {
+  return Cc["@mozilla.org/network/standard-url-mutator;1"]
+           .createInstance(Ci.nsIStandardURLMutator) // Or another interface implemented by this object
+           .init(Ci.nsIStandardURL.URLTYPE_AUTHORITY, 65535, aSpec, "UTF-8", null) // returns nsIURIMutator
+           .finalize()
+           .QueryInterface(Ci.nsIStandardURL); // we want it to return nsIStandardURL
+}
+
+```
