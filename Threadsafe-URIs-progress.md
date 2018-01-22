@@ -1,5 +1,7 @@
 # Setters in IDL
 
+### Tracking bug: [OMT-nsIURI](https://bugzilla.mozilla.org/show_bug.cgi?id=922464)
+
 ## nsIURI setters
 
 - [x] nsIURI.spec [~~bug 1431204~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1431204)
@@ -121,17 +123,17 @@ nsIURIWithBlobImpl -> nsISupports
 nsSupportsWeakReference -> nsISupportsWeakReference -> nsISupports (!!)
 void ForgetBlobImpl() (!!)
 
-# Protocol handlers:
+# Protocol handler implementations:
 
 `nsIProtocolHandler`
   `GenericProtocolHandler [deleted 1420622]`
   `FeedProtocolHandler [deleted 1420622]`
   `PodCastProtocolHandler [deleted 1420622]`
   `nsChromeProtocolHandler`
-  `ProtocolHandler // test_no_remote_registration.js`
+  `ProtocolHandler (test_no_remote_registration.js)`
   `nsHostObjectProtocolHandler`
-    `-> nsFontTableProtocolHandler`
-    `-> nsBlobProtocolHandler`
+    `nsFontTableProtocolHandler`
+    `nsBlobProtocolHandler`
   `nsJSProtocolHandler`
   `nsIconProtocolHandler`
   `nsJARProtocolHandler`
@@ -147,10 +149,10 @@ void ForgetBlobImpl() (!!)
   `BaseWebSocketChannel`
   `WebSocketChannelChild`
   `nsWyciwygProtocolHandler`
-  `CustomProtocolHandler // browser_nsIFormPOSTActionChannel.js`
-  `ProtocolHandler // test_1351443-missing-NewChannel2.js`
-  `ProtocolHandler // test_bug894586.js`
-  `TestProtocolHandler // test_protocolproxyservice.js`
+  `CustomProtocolHandler (browser_nsIFormPOSTActionChannel.js)`
+  `ProtocolHandler (test_1351443-missing-NewChannel2.js)`
+  `ProtocolHandler (test_bug894586.js)`
+  `TestProtocolHandler (test_protocolproxyservice.js)`
   `PageIconProtocolHandler`
   `mozProtocolHandler`
   `nsHostObjectProtocolHandler`
@@ -158,6 +160,8 @@ void ForgetBlobImpl() (!!)
   `PageThumbsProtocol`
   `nsExternalProtocolHandler`
   `nsAndroidProtocolHandler`
+
+# Protocol handler interfaces
 
 `nsIProtocolHandlerWithDynamicFlags`
 `nsISubstitutingProtocolHandler`
