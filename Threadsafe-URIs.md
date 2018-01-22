@@ -1,0 +1,167 @@
+# Setters in IDL
+
+## nsIURI setters
+
+- [x] nsIURI.spec [~~bug 1431204~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1431204)
+- [ ] nsIURI.scheme
+- [ ] nsIURI.userPass
+- [ ] nsIURI.username
+- [ ] nsIURI.password
+- [ ] nsIURI.hostPort
+- [ ] nsIURI.setHostAndPort()
+- [ ] nsIURI.host
+- [ ] nsIURI.port
+- [ ] nsIURI.pathQueryRef
+- [ ] nsIURI.ref
+- [ ] nsIURI.filePath
+- [ ] nsIURI.query
+- [ ] nsIURI.setQueryWithEncoding
+
+## nsIURL setters
+
+- [ ] nsIURL.directory
+- [ ] nsIURL.fileName
+- [ ] nsIURL.fileBaseName
+- [ ] nsIURL.fileExtension
+
+## nsIFileURL setters
+
+- [ ] nsIFileURL.file
+
+## nsIStandardURL setters [~~bug 1432187~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432187)
+
+- [x] nsIStandardURL.init
+- [x] nsIStandardURL.setDefaultPort()
+
+## nsIMutable setters
+
+- [ ] nsIMutable.mutable
+
+## nsISerializable setters
+
+- [x] nsISerializable.read [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#100)
+
+## nsIIPCSerializableURI setters
+
+- [x] nsIIPCSerializableURI.deserialize [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#94)
+
+## nsIJARURI setters
+
+- [ ] nsIJARURI.JAREntry
+
+## nsIMozIconURI setters
+
+- [ ] nsIMozIconURI.iconURL
+- [ ] nsIMozIconURI.imageSize
+- [ ] nsIMozIconURI.contentType
+
+## nsIWeakReference setters
+
+- [ ] nsIWeakReference - not thread safe!! [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
+
+# Classes implementing nsIURI
+
+- nsStandardURL [nsStandardURL.h](https://searchfox.org/mozilla-central/source/netwerk/base/nsStandardURL.h)
+  - SubstitutingURL [SubstitutingProtocolHandler.h](https://searchfox.org/mozilla-central/source/netwerk/protocol/res/SubstitutingProtocolHandler.h)
+- nsSimpleURI [nsSimpleURI](https://searchfox.org/mozilla-central/source/netwerk/base/nsSimpleURI.h)
+  - nsSimpleNestedURI [nsSimpleNestedURI.h](https://searchfox.org/mozilla-central/source/netwerk/base/nsSimpleNestedURI.h)
+    - nsNestedAboutURI [nsAboutProtocolHandler.h](https://searchfox.org/mozilla-central/source/netwerk/protocol/about/nsAboutProtocolHandler.h)
+  - nsHostObjectURI [nsHostObjectURI](https://searchfox.org/mozilla-central/source/dom/file/nsHostObjectURI.h)
+  - nsJSURI [nsJSProtocolHandler.h](https://searchfox.org/mozilla-central/source/dom/jsurl/nsJSProtocolHandler.h)
+- nsJARURI [nsJARURI.h](https://searchfox.org/mozilla-central/source/modules/libjar/nsJARURI.h)
+- NullPrincipalURI [NullPrincipalURI.h](https://searchfox.org/mozilla-central/source/caps/NullPrincipalURI.h)
+- nsMozIconURI [nsIconURI.h](https://searchfox.org/mozilla-central/source/image/decoders/icon/nsIconURI.h)
+
+# Interfaces implemented by nsIURI objects
+
+### nsStandardURL
+nsIFileURL -> nsIURL -> nsIURI -> nsISupports
+nsIStandardURL -> nsIMutable -> nsISupports
+nsISerializable -> nsISupports
+nsIClassInfo -> nsISupports
+nsISizeOf -> nsISupports
+nsIIPCSerializableURI -> nsISupports
+nsISensitiveInfoHiddenURI -> nsISupports
+
+### nsSimpleURI
+nsIURI -> nsISupports
+nsISerializable -> nsISupports
+nsIClassInfo -> nsISupports
+nsIMutable -> nsISupports
+nsISizeOf -> nsISupports
+nsIIPCSerializableURI -> nsISupports
+
+### nsSimpleNestedURI: (extends nsSimpleURI)
+nsINestedURI -> nsISupports
+
+### nsNestedAboutURI: (extends nsSimpleNestedURI)
+
+### SubstitutingURL: (extends nsStandardURL)
+
+### nsJARURI
+nsIJARURI -> nsIURL -> nsIURI -> nsISupports
+nsISerializale -> nsISupports
+nsIClassInfo -> nsISupports
+nsINestedURI -> nsISupports
+nsIIPCSerializableURI -> nsISupports
+
+### NullPrincipalURI
+nsIURI -> nsISupports
+nsISizeOf -> nsISupports
+nsIIPCSerializableURI -> nsISupports
+
+### nsMozIconURI
+nsIMozIconURI -> nsIURI -> nsISupports
+nsIIPCSerializableURI -> nsISupports
+nsINestedURI -> nsISupports
+
+### nsHostObjectURI: (extends nsSimpleURI)
+nsIURIWithPrincipal -> nsISupports
+nsIURIWithBlobImpl -> nsISupports
+nsSupportsWeakReference -> nsISupportsWeakReference -> nsISupports (!!)
+void ForgetBlobImpl() (!!)
+
+# Protocol handlers:
+
+`nsIProtocolHandler`
+  `GenericProtocolHandler [deleted 1420622]`
+  `FeedProtocolHandler [deleted 1420622]`
+  `PodCastProtocolHandler [deleted 1420622]`
+  `nsChromeProtocolHandler`
+  `ProtocolHandler // test_no_remote_registration.js`
+  `nsHostObjectProtocolHandler`
+    `-> nsFontTableProtocolHandler`
+    `-> nsBlobProtocolHandler`
+  `nsJSProtocolHandler`
+  `nsIconProtocolHandler`
+  `nsJARProtocolHandler`
+  `nsAboutProtocolHandler`
+  `nsDataHandler`
+  `nsFileProtocolHandler`
+  `nsGIOProtocolHandler`
+  `nsHttpHandler`
+  `ExtensionProtocolHandler`
+  `SubstitutingProtocolHandler`
+  `nsResProtocolHandler`
+  `nsViewSourceHandler`
+  `BaseWebSocketChannel`
+  `WebSocketChannelChild`
+  `nsWyciwygProtocolHandler`
+  `CustomProtocolHandler // browser_nsIFormPOSTActionChannel.js`
+  `ProtocolHandler // test_1351443-missing-NewChannel2.js`
+  `ProtocolHandler // test_bug894586.js`
+  `TestProtocolHandler // test_protocolproxyservice.js`
+  `PageIconProtocolHandler`
+  `mozProtocolHandler`
+  `nsHostObjectProtocolHandler`
+  `nsAnnoProtocolHandler`
+  `PageThumbsProtocol`
+  `nsExternalProtocolHandler`
+  `nsAndroidProtocolHandler`
+
+`nsIProtocolHandlerWithDynamicFlags`
+`nsISubstitutingProtocolHandler`
+`nsIJARProtocolHandler`
+`nsIExternalProtocolHandler`
+`nsIProxiedProtocolHandler`
+`nsIHttpProtocolHandler`
