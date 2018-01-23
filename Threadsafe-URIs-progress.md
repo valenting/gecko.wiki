@@ -19,12 +19,12 @@
 - [ ] nsIURI.query
 - [ ] nsIURI.setQueryWithEncoding
 
-## nsIURL setters
+## nsIURL setters [bug 1432519](https://bugzilla.mozilla.org/show_bug.cgi?id=1432519) [bug 1432320](https://bugzilla.mozilla.org/show_bug.cgi?id=1432320)
 
-- [ ] nsIURL.directory
-- [ ] nsIURL.fileName
-- [ ] nsIURL.fileBaseName
-- [ ] nsIURL.fileExtension
+- [x] nsIURL.directory
+- [x] nsIURL.fileName
+- [x] nsIURL.fileBaseName
+- [x] nsIURL.fileExtension
 
 ## nsIFileURL setters
 
