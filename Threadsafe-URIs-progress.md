@@ -51,11 +51,11 @@
 
 - [x] nsIJARURI.JAREntry
 
-## nsIMozIconURI setters
+## nsIMozIconURI setters [bug 1432620](https://bugzilla.mozilla.org/show_bug.cgi?id=1432620)
 
-- [ ] nsIMozIconURI.iconURL
-- [ ] nsIMozIconURI.imageSize
-- [ ] nsIMozIconURI.contentType
+- [x] nsIMozIconURI.iconURL
+- [x] nsIMozIconURI.imageSize
+- [x] nsIMozIconURI.contentType
 
 ## nsIWeakReference setters
 
