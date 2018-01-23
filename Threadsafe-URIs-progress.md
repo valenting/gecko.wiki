@@ -26,9 +26,9 @@
 - [x] nsIURL.fileBaseName
 - [x] nsIURL.fileExtension
 
-## nsIFileURL setters
+## nsIFileURL setters [bug 1432602](https://bugzilla.mozilla.org/show_bug.cgi?id=1432602)
 
-- [ ] nsIFileURL.file
+- [x] nsIFileURL.file
 
 ## nsIStandardURL setters [~~bug 1432187~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432187)
 
