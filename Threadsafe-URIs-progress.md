@@ -47,9 +47,9 @@
 
 - [x] nsIIPCSerializableURI.deserialize [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#94)
 
-## nsIJARURI setters
+## nsIJARURI setters [bug 1432613](https://bugzilla.mozilla.org/show_bug.cgi?id=1432613)
 
-- [ ] nsIJARURI.JAREntry
+- [x] nsIJARURI.JAREntry
 
 ## nsIMozIconURI setters
 
