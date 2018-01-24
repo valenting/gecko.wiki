@@ -9,8 +9,8 @@
 - [ ] nsIURI.userPass
 - [ ] nsIURI.username
 - [ ] nsIURI.password
-- [ ] nsIURI.hostPort
-- [ ] nsIURI.setHostAndPort()
+- [x] nsIURI.hostPort
+- [x] nsIURI.setHostAndPort() > we can remove this method
 - [ ] nsIURI.host
 - [ ] nsIURI.port
 - [ ] nsIURI.pathQueryRef
