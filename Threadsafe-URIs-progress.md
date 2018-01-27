@@ -13,7 +13,7 @@
 - [x] nsIURI.setHostAndPort() > we can remove this method
 - [ ] nsIURI.host
 - [ ] nsIURI.port
-- [ ] nsIURI.pathQueryRef
+- [x] nsIURI.pathQueryRef
 - [ ] nsIURI.ref
 - [ ] nsIURI.filePath
 - [ ] nsIURI.query
