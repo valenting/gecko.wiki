@@ -6,18 +6,18 @@
 
 - [x] nsIURI.spec [~~bug 1431204~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1431204)
 - [ ] nsIURI.scheme
-- [ ] nsIURI.userPass
-- [ ] nsIURI.username
-- [ ] nsIURI.password
+- [x] nsIURI.userPass
+- [x] nsIURI.username
+- [x] nsIURI.password
 - [x] nsIURI.hostPort
 - [x] nsIURI.setHostAndPort() > we can remove this method
 - [ ] nsIURI.host
 - [ ] nsIURI.port
 - [x] nsIURI.pathQueryRef
-- [ ] nsIURI.ref
-- [ ] nsIURI.filePath
-- [ ] nsIURI.query
-- [ ] nsIURI.setQueryWithEncoding
+- [x] nsIURI.ref
+- [x] nsIURI.filePath
+- [x] nsIURI.query
+- [x] nsIURI.setQueryWithEncoding
 
 ## nsIURL setters [bug 1432519](https://bugzilla.mozilla.org/show_bug.cgi?id=1432519) [bug 1432320](https://bugzilla.mozilla.org/show_bug.cgi?id=1432320)
 
