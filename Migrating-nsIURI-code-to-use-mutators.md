@@ -114,10 +114,10 @@ becomes
 #include "nsIURIMutator.h"
 nsresult EvenBetterWay(nsACString& aSpec, nsIURI** aNewURI) {
     return NS_MutateURI(NS_STANDARDURLMUTATOR_CONTRACTID) /* note mutator in the name */
-             .Apply<nsIStandardURLMutator>(&nsIStandardURLMutator::Init,
-                                           nsIStandardURL::URLTYPE_NO_AUTHORITY, -1,
-                                           aSpec, nullptr, nullptr,
-                                           nullptr) /* last arg is mutator. Usually null in C++ */
+             .Apply(NS_MutatorMethod(&nsIStandardURLMutator::Init,
+                                     nsIStandardURL::URLTYPE_NO_AUTHORITY, -1,
+                                     aSpec, nullptr, nullptr,
+                                     nullptr)) /* last arg is mutator. Usually null in C++ */
              .Finalize(aNewURI);
 }
 ```
