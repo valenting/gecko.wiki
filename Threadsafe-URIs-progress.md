@@ -2,31 +2,31 @@
 
 ### Tracking bug: [OMT-nsIURI](https://bugzilla.mozilla.org/show_bug.cgi?id=922464)
 
-## nsIURI setters
+## nsIURI setters  [~~bug 1433958~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1433958)  [bug 1434163](https://bugzilla.mozilla.org/show_bug.cgi?id=1434163)
 
 - [x] nsIURI.spec [~~bug 1431204~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1431204)
-- [ ] nsIURI.scheme
+- [x] nsIURI.scheme
 - [x] nsIURI.userPass
 - [x] nsIURI.username
 - [x] nsIURI.password
 - [x] nsIURI.hostPort
 - [x] nsIURI.setHostAndPort() > we can remove this method
-- [ ] nsIURI.host
-- [ ] nsIURI.port
+- [x] nsIURI.host
+- [x] nsIURI.port
 - [x] nsIURI.pathQueryRef
 - [x] nsIURI.ref
 - [x] nsIURI.filePath
 - [x] nsIURI.query
 - [x] nsIURI.setQueryWithEncoding
 
-## nsIURL setters [bug 1432519](https://bugzilla.mozilla.org/show_bug.cgi?id=1432519) [bug 1432320](https://bugzilla.mozilla.org/show_bug.cgi?id=1432320)
+## nsIURL setters [~~bug 1432519~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432519) [~~bug 1432320~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432320)
 
 - [x] nsIURL.directory
 - [x] nsIURL.fileName
 - [x] nsIURL.fileBaseName
 - [x] nsIURL.fileExtension
 
-## nsIFileURL setters [bug 1432602](https://bugzilla.mozilla.org/show_bug.cgi?id=1432602)
+## nsIFileURL setters [~~bug 1432602~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432602) [~~bug 1434766~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1434766)
 
 - [x] nsIFileURL.file
 
@@ -43,21 +43,21 @@
 
 - [x] nsISerializable.read [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#100)
 
-## nsIIPCSerializableURI setters
+## nsIIPCSerializableURI setters [bug 1441688](https://bugzilla.mozilla.org/show_bug.cgi?id=1441688)
 
 - [x] nsIIPCSerializableURI.deserialize [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#94)
 
-## nsIJARURI setters [bug 1432613](https://bugzilla.mozilla.org/show_bug.cgi?id=1432613)
+## nsIJARURI setters [~~bug 1432613~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432613)
 
 - [x] nsIJARURI.JAREntry
 
-## nsIMozIconURI setters [bug 1432620](https://bugzilla.mozilla.org/show_bug.cgi?id=1432620)
+## nsIMozIconURI setters [~~bug 1432620~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1432620)
 
 - [x] nsIMozIconURI.iconURL
 - [x] nsIMozIconURI.imageSize
 - [x] nsIMozIconURI.contentType
 
-## nsIWeakReference setters
+## nsIWeakReference setters [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
 
 - [ ] nsIWeakReference - not thread safe!! [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
 
