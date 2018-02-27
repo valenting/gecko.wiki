@@ -120,6 +120,8 @@ nsresult EvenBetterWay(nsACString& aSpec, nsIURI** aNewURI) {
                                      nullptr)) /* last arg is mutator. Usually null in C++ */
              .Finalize(aNewURI);
 }
+// Note: if you need to pass a refcounted object to NS_MutatorMethod it must be wrapped in RefPtr or nsCOMPtr
+
 ```
 
 ## JS: call init (or other methods) on a URI
