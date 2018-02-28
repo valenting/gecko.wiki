@@ -61,6 +61,12 @@
 
 - [ ] nsIWeakReference - not thread safe!! [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
 
+## Other issues
+- [ ] Get rid of internal mutability
+- [ ] Make constructors private
+- [ ] Ensure that mutator.finalize() returns error when it has an empty URI
+
+
 # Classes implementing nsIURI
 
 - nsStandardURL [nsStandardURL.h](https://searchfox.org/mozilla-central/source/netwerk/base/nsStandardURL.h)
