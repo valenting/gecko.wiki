@@ -65,6 +65,7 @@
 - [ ] Get rid of internal mutability
 - [ ] Make constructors private
 - [ ] Ensure that mutator.finalize() returns error when it has an empty URI
+- [ ] Followup - remove unnecessary clone() calls - immutable, so no clones necessary.
 
 
 # Classes implementing nsIURI
