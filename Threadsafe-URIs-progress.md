@@ -2,7 +2,7 @@
 
 ### Tracking bug: [OMT-nsIURI](https://bugzilla.mozilla.org/show_bug.cgi?id=922464)
 
-## nsIURI setters  [~~bug 1433958~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1433958)  [bug 1434163](https://bugzilla.mozilla.org/show_bug.cgi?id=1434163)
+## nsIURI setters  [~~bug 1433958~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1433958)  [~~bug 1434163~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1434163)
 
 - [x] nsIURI.spec [~~bug 1431204~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1431204)
 - [x] nsIURI.scheme
