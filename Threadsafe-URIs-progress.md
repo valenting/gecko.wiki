@@ -43,7 +43,7 @@
 
 - [x] nsISerializable.read [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#100)
 
-## nsIIPCSerializableURI setters [bug 1441688](https://bugzilla.mozilla.org/show_bug.cgi?id=1441688)
+## nsIIPCSerializableURI setters [~~bug 1441688~~](https://bugzilla.mozilla.org/show_bug.cgi?id=1441688)
 
 - [x] nsIIPCSerializableURI.deserialize [almost-done](https://searchfox.org/mozilla-central/rev/b7e3ec2468d42fa59d86c03ec7afeb209813f1d4/netwerk/base/nsIURIMutator.idl#94)
 
