@@ -64,7 +64,7 @@
 ## Other issues
 - [ ] Get rid of internal mutability
 - [ ] Remove linkedList from nsStandardURL (or make thread safe)
-- [ ] Make constructors private
+- [ ] Make constructors private [bug 1442242](https://bugzilla.mozilla.org/show_bug.cgi?id=1442242)
 - [ ] Ensure that mutator.finalize() returns error when it has an empty URI
 - [ ] Followup - remove unnecessary clone() calls - immutable, so no clones necessary.
 
