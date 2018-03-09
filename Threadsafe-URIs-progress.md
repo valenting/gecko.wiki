@@ -63,6 +63,7 @@
 
 ## Other issues
 - [ ] Get rid of internal mutability
+- [ ] Mark implementations NS_DECL_THREADSAFE_ISUPPORTS
 - [ ] Remove linkedList from nsStandardURL (or make thread safe)
 - [ ] Make constructors private [bug 1442242](https://bugzilla.mozilla.org/show_bug.cgi?id=1442242)
 - [ ] Ensure that mutator.finalize() returns error when it has an empty URI
