@@ -59,15 +59,15 @@
 
 ## nsIWeakReference setters [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
 
-- [ ] nsIWeakReference - not thread safe!! [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
+- [x] nsIWeakReference - not thread safe!! [bug 1416791](https://bugzilla.mozilla.org/show_bug.cgi?id=1416791)
 
 ## Other issues
-- [ ] Get rid of internal mutability
-- [ ] Mark implementations NS_DECL_THREADSAFE_ISUPPORTS
-- [ ] Remove linkedList from nsStandardURL (or make thread safe)
-- [ ] Make constructors private [bug 1442242](https://bugzilla.mozilla.org/show_bug.cgi?id=1442242)
+- [x] Get rid of internal mutability
+- [x] Mark implementations NS_DECL_THREADSAFE_ISUPPORTS
+- [x] Remove linkedList from nsStandardURL (or make thread safe)
+- [x] Make constructors private [bug 1442242](https://bugzilla.mozilla.org/show_bug.cgi?id=1442242)
 - [ ] Ensure that mutator.finalize() returns error when it has an empty URI
-- [ ] Followup - remove unnecessary clone() calls - immutable, so no clones necessary.
+- [x] Followup - remove unnecessary clone() calls - immutable, so no clones necessary. (1448330, 1476928)
 
 
 # Classes implementing nsIURI
