@@ -74,6 +74,7 @@
 
 - nsStandardURL [nsStandardURL.h](https://searchfox.org/mozilla-central/source/netwerk/base/nsStandardURL.h)
   - SubstitutingURL [SubstitutingProtocolHandler.h](https://searchfox.org/mozilla-central/source/netwerk/protocol/res/SubstitutingProtocolHandler.h)
+    - SubstitutingJARURL [SubstitutingJARURI.h](https://searchfox.org/mozilla-central/source/netwerk/protocol/res/SubstitutingJARURI.h#26)
 - nsSimpleURI [nsSimpleURI](https://searchfox.org/mozilla-central/source/netwerk/base/nsSimpleURI.h)
   - nsSimpleNestedURI [nsSimpleNestedURI.h](https://searchfox.org/mozilla-central/source/netwerk/base/nsSimpleNestedURI.h)
     - nsNestedAboutURI [nsAboutProtocolHandler.h](https://searchfox.org/mozilla-central/source/netwerk/protocol/about/nsAboutProtocolHandler.h)
